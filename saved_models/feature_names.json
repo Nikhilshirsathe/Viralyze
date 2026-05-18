@@ -1,0 +1,19 @@
+[
+    "Views",
+    "Likes",
+    "Shares",
+    "Comments",
+    "total_engagement",
+    "engagement_rate",
+    "engagement_score",
+    "view_to_like_ratio",
+    "comment_to_like_ratio",
+    "share_to_like_ratio",
+    "likes_per_view",
+    "comments_per_view",
+    "shares_per_view",
+    "Platform_encoded",
+    "Content_Type_encoded",
+    "Region_encoded",
+    "Hashtag_encoded"
+]
